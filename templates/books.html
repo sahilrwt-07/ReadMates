@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Books — ReadMates</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="/" class="navbar-brand">ReadMates</a>
+    <a href="/dashboard">Dashboard</a>
+    <a href="/feedback">Feedback</a>
+    <a href="/logout" class="logout">Logout</a>
+</nav>
+
+<div class="container">
+    <div class="page-header">
+        <h2>📚 Reading List</h2>
+        <p>Vote for your favourite pick this season</p>
+        <div class="divider"></div>
+    </div>
+
+    <div class="books-actions">
+        <a href="/add_book"><button class="btn-primary btn-sm">+ Add Book</button></a>
+        <a href="/winner"><button class="btn-forest btn-sm">🏆 See Winner</button></a>
+    </div>
+
+    <div class="books-grid">
+        {% for book in books %}
+        <div class="book-card">
+            <h3>{{ book[1] }}</h3>
+            <p class="author">by {{ book[2] }}</p>
+            <div class="vote-row">
+                <span class="vote-count">{{ book[3] }} votes</span>
+                <form action="/vote/{{ book[0] }}" method="POST">
+                    <button type="submit" class="btn-primary btn-sm">Vote</button>
+                </form>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+</body>
+</html>

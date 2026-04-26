@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Dashboard — ReadMates</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="/" class="navbar-brand">ReadMates</a>
+    <a href="/books">Books</a>
+    <a href="/feedback">Feedback</a>
+    <a href="/logout" class="logout">Logout</a>
+</nav>
+
+<div class="container">
+    <div class="page-header">
+        <h2>Your Dashboard</h2>
+        <p>Manage your book club activities</p>
+        <div class="divider"></div>
+    </div>
+
+    <div class="dashboard-grid">
+        <a href="/books" class="dash-card">
+            <div class="icon">📚</div>
+            <h3>Browse Books</h3>
+            <p>Explore the reading list</p>
+        </a>
+        <a href="/add_book" class="dash-card">
+            <div class="icon">➕</div>
+            <h3>Add a Book</h3>
+            <p>Suggest a new title</p>
+        </a>
+        <a href="/winner" class="dash-card">
+            <div class="icon">🏆</div>
+            <h3>See Winner</h3>
+            <p>Top voted book</p>
+        </a>
+        <a href="/view_feedback" class="dash-card">
+            <div class="icon">💬</div>
+            <h3>Feedback</h3>
+            <p>Read member thoughts</p>
+        </a>
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>ReadMates — Your Book Club</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="/" class="navbar-brand">ReadMates</a>
+    <a href="/books">Books</a>
+    <a href="/feedback">Feedback</a>
+</nav>
+
+<div class="hero">
+    <h1>The Club for<br><span>Curious Readers</span></h1>
+    <div class="hero-divider"></div>
+    <p>Discover great books, vote for your favourites, and share your thoughts with fellow readers.</p>
+    <div class="btn-group">
+        <a href="/register"><button class="btn-primary">Join the Club</button></a>
+        <a href="/login"><button class="btn-outline">Sign In</button></a>
+    </div>
+</div>
+
+</body>
+</html>

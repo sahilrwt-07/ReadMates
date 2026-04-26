@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Feedback — ReadMates</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="/" class="navbar-brand">ReadMates</a>
+    <a href="/dashboard">Dashboard</a>
+    <a href="/logout" class="logout">Logout</a>
+</nav>
+
+<div class="container">
+    <div class="form-card">
+        <h2>Share Feedback</h2>
+        <p class="subtitle">Let the club know your thoughts, suggestions, or reviews</p>
+
+        <form method="POST">
+            <div class="form-group">
+                <label>Your Message</label>
+                <textarea name="message" placeholder="What's on your mind?" required></textarea>
+            </div>
+            <button type="submit" style="width:100%; margin-top:8px;">Submit Feedback</button>
+        </form>
+
+        <div class="form-footer">
+            <a href="/view_feedback">View all feedback →</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

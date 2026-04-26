@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Add Book — ReadMates</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="/" class="navbar-brand">ReadMates</a>
+    <a href="/dashboard">Dashboard</a>
+    <a href="/books">Books</a>
+    <a href="/logout" class="logout">Logout</a>
+</nav>
+
+<div class="container">
+    <div class="form-card">
+        <h2>Add a New Book</h2>
+        <p class="subtitle">Suggest a title for the club to read and vote on</p>
+
+        <form method="POST">
+            <div class="form-group">
+                <label>Book Title</label>
+                <input type="text" name="title" placeholder="e.g. Pride and Prejudice" required>
+            </div>
+            <div class="form-group">
+                <label>Author</label>
+                <input type="text" name="author" placeholder="e.g. Jane Austen" required>
+            </div>
+            <button type="submit" style="width:100%; margin-top:8px;">Add to List</button>
+        </form>
+
+        <div class="form-footer">
+            <a href="/books">← Back to books</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

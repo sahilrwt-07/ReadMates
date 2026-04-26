@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>All Feedback — ReadMates</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="/" class="navbar-brand">ReadMates</a>
+    <a href="/dashboard">Dashboard</a>
+    <a href="/feedback">Give Feedback</a>
+    <a href="/logout" class="logout">Logout</a>
+</nav>
+
+<div class="container">
+    <div class="page-header">
+        <h2>💬 Member Feedback</h2>
+        <p>Thoughts and reviews from the reading community</p>
+        <div class="divider"></div>
+    </div>
+
+    <div class="feedback-grid">
+        {% for fb in feedbacks %}
+        <div class="feedback-card">
+            <p class="feedback-user">{{ fb[2] }}</p>
+            <p>{{ fb[1] }}</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+</body>
+</html>
